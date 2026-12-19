@@ -34,3 +34,18 @@ Emergency, Cardiology, Surgery, Pediatrics
 
 ## Task Board
 We managed our tasks on [Trello](https://trello.com/b/w0JZ26bZ/hospital)
+
+## Design Diagrams
+
+### Use Case Diagram
+![Use Case Diagram](TeamProj.drawio.png)
+
+### Activity Diagram
+![Activity Diagram](TeamA.drawio.png)
+
+### Editable Files
+- [Use Case (draw.io)](Usecase.drawio)
+- [Activity Diagram (draw.io)](Activity%20Diagram.drawio)
+
+
+
