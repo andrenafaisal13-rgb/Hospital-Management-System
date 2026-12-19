@@ -14,6 +14,7 @@ A system for managing patients, doctors, appointments, medical records, rooms, a
 
 ## Mind Map
 ![Mind Map](Screenshot%202026-11-23%20230815.png)
+https://coggle.it/diagram/auZMnOt4VMugcmtT/t/-/s0kS8FPaYUvc30jAkfYyB9KcPe57ctupN-dU0-uWkPI
 
 ## Users
 Nurses, Receptionists, Doctors, Patients, Accountants
