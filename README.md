@@ -13,7 +13,7 @@ A system for managing patients, doctors, appointments, medical records, rooms, a
 
 
 ## Mind Map
-![Mind Map](Screenshot 2026-12-19 203621)
+![Mind Map](Screenshot 2026-12-19 203621.png)
 https://coggle.it/diagram/auZMnOt4VMugcmtT/t/-/s0kS8FPaYUvc30jAkfYyB9KcPe57ctupN-dU0-uWkPI
 
 ## Users
