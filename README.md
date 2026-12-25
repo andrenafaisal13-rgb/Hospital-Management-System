@@ -1,5 +1,5 @@
 # Hospital Management System
-A system for managing patients, doctors, appointments, medical records, rooms, and billing.
+A system that helps hospitals manage patients, doctors, appointments, medical records, rooms, and billing, to reduce lost records, appointment conflicts, and billing errors.
 
 ## Team Members
 - Andrena Faisal
