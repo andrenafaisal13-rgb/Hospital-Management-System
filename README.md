@@ -17,7 +17,7 @@ A system that helps hospitals manage patients, doctors, appointments, medical re
 https://coggle.it/diagram/auZMnOt4VMugcmtT/t/-/s0kS8FPaYUvc30jAkfYyB9KcPe57ctupN-dU0-uWkPI
 
 ## Users
-Nurses, Receptionists, Doctors, Patients, Accountants
+Nurses, Receptionists, Doctors, Patients, Accountants , Admin
 
 ## Functional Requirements
 - Appointments (book, cancel, reschedule)
